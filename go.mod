@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/erizeta/qilat v0.2.4
-	github.com/quic-go/quic-go v0.65.0
+	github.com/quic-go/quic-go v0.66.0
 )
 
 require (
